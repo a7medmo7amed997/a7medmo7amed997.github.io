@@ -1,0 +1,6 @@
+{
+  "name": "Ahmed Mohamed Portfolio",
+  "description": "Portfolio for Ahmed Mohamed, GIS Analyst & Cartographer Web Developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
