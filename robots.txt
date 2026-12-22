@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a7medmo7amed997.github.io/sitemap.xml
